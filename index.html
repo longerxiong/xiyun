@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>抖音乐子栖云(杨典) | xiyun</title>
+<meta name="description" content="关于抖音名称栖云(抖音号69661233342)" />
+<link rel="canonical" href="https://longerxiong.github.io/xiyun/" />
+<meta property="og:title" content="抖音乐子栖云(杨典)" />
+<meta property="og:description" content="关于抖音名称栖云(抖音号69661233342)" />
+<meta property="og:url" content="https://longerxiong.github.io/xiyun/" />
+<meta property="og:type" content="website" />
+<meta name="color-scheme" content="dark" />
+<style>
+  :root{
+    --bg:#1b1a18;
+    --paper:#26241f;
+    --paper2:#2c2923;
+    --ink:#e8e3d8;
+    --muted:#a39c8e;
+    --line:#3a352d;
+    --line2:#4b4438;
+    --accent:#d9a25a;
+    --accent2:#c1633d;
+    --accent3:#96a06b;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth;scroll-padding-top:78px;background:var(--bg)}
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font-family:"Microsoft YaHei","微软雅黑","MSYH",-apple-system,"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Source Han Sans SC",sans-serif;
+    font-size:16.5px;line-height:1.9;letter-spacing:.005em;
+    -webkit-font-smoothing:antialiased;overflow-x:hidden;
+  }
+  /* 纸张质感：极淡的斜向纹理，避免死板纯色 */
+  body::before{
+    content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.5;
+    background-image:repeating-linear-gradient(115deg,rgba(255,255,255,.014) 0 1px,transparent 1px 4px);
+  }
+  img{max-width:100%}
+  a{color:var(--accent);text-decoration:none;border-bottom:1px dashed rgba(217,162,90,.45);transition:.18s}
+  a:hover{color:#f0c184;border-bottom-color:var(--accent)}
+  ::selection{background:rgba(217,162,90,.35);color:#fff8ec}
+
+  /* ---------- 顶栏 ---------- */
+  .bar{
+    position:sticky;top:0;z-index:40;display:flex;align-items:center;gap:18px;
+    padding:13px clamp(14px,4vw,34px);background:rgba(27,26,24,.94);
+    border-bottom:1px solid var(--line);
+    backdrop-filter:blur(3px);
+  }
+  .logo{
+    display:inline-flex;align-items:center;gap:8px;font-size:1.02rem;font-weight:700;
+    color:var(--ink);border-bottom:0;letter-spacing:.04em;flex:0 0 auto;
+  }
+  .logo svg{width:21px;height:21px;stroke:var(--accent2);fill:none;stroke-width:1.7;
+    stroke-linecap:round;stroke-linejoin:round;transform:rotate(-7deg)}
+  .bar nav{
+    display:flex;gap:16px;margin-left:auto;font-size:.86rem;overflow-x:auto;
+    scrollbar-width:none;white-space:nowrap;
+  }
+  .bar nav::-webkit-scrollbar{display:none}
+  .bar nav a{color:var(--muted);border-bottom:0;padding:2px 0;position:relative}
+  .bar nav a:hover{color:var(--ink)}
+  .bar nav a:hover::after{
+    content:"";position:absolute;left:0;right:0;bottom:-3px;height:5px;
+    background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='60' height='6'><path d='M1.5 4c9-2 17 1.6 27 .4s19-2 30 .2' fill='none' stroke='%23d9a25a' stroke-width='1.6' stroke-linecap='round'/></svg>") repeat-x left bottom/60px 6px;
+  }
+
+  /* ---------- 版面：12 栏不规则 ---------- */
+  .sheet{
+    position:relative;z-index:1;display:grid;grid-template-columns:repeat(12,1fr);
+    column-gap:clamp(10px,1.6vw,20px);row-gap:clamp(34px,5vw,64px);
+    max-width:1100px;margin:0 auto;padding:clamp(26px,4vw,52px) clamp(14px,4vw,34px) clamp(56px,8vw,96px);
+  }
+  .block{min-width:0}
+  .block:nth-of-type(3n+1){grid-column:1 / span 10}
+  .block:nth-of-type(3n+2){grid-column:2 / span 10}
+  .block:nth-of-type(3n+3){grid-column:2 / span 9}
+
+  h2.ht{
+    display:inline-block;width:-moz-fit-content;width:fit-content;max-width:100%;
+    margin:0 0 clamp(14px,2vw,22px);
+    font-size:clamp(1.34rem,2.6vw,1.86rem);font-weight:700;letter-spacing:.01em;line-height:1.45;
+    padding-bottom:12px;
+    background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='163' height='10'><path d='M1 6.6c15-2.6 27 2.4 44 1.1s30-3.2 45-1.1 26 2.6 37 .4 24-2 35-1' fill='none' stroke='%234b4438' stroke-width='2' stroke-linecap='round'/></svg>") repeat-x left bottom/163px 10px;
+  }
+  h2.ht::before{
+    content:"";display:inline-block;width:15px;height:15px;margin-right:11px;vertical-align:-1px;
+    background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'><path d='M10.2 3.6c3 .2 5 2.4 5.4 5.3.4 3-1.6 5.6-4.6 6-3.4.5-6-1.8-6.2-5-.2-3 2-5.9 5.4-6.3' fill='none' stroke='%23c1633d' stroke-width='1.7' stroke-linecap='round'/></svg>") no-repeat center/contain;
+  }
+  h2.ht .note{font-size:.72em;color:var(--muted);font-weight:400}
+
+  p{margin:0 0 1.1em;max-width:46em}
+  p:last-child{margin-bottom:0}
+  strong{font-weight:700;color:#fff6e6;background:rgba(217,162,90,.18);padding:0 2px}
+  em{font-style:normal;color:var(--accent);font-weight:700}
+  .tel{
+    font-weight:700;color:#ffe6bd;padding:0 5px;border-bottom:2px dashed rgba(193,99,61,.85);
+    background:rgba(193,99,61,.13);white-space:nowrap
+  }
+
+  /* ---------- 图片拼贴 ---------- */
+  .collage{
+    display:grid;grid-template-columns:repeat(12,1fr);
+    gap:clamp(10px,1.7vw,22px);align-items:start;grid-auto-flow:row dense;
+  }
+  .ph{
+    margin:0;padding:7px;min-width:0;
+    background:var(--paper);border:1px solid var(--line);
+    border-radius:5px 19px 6px 15px;
+    box-shadow:5px 6px 0 rgba(0,0,0,.42);
+    transition:transform .28s ease,box-shadow .28s ease,border-color .2s;
+  }
+  .ph img{
+    display:block;width:100%;height:auto;max-height:min(680px,78vh);object-fit:contain;
+    background:transparent;border-radius:2px 11px 3px 9px;cursor:zoom-in;
+  }
+  .ph:hover{transform:rotate(0deg) translateY(-3px);box-shadow:8px 10px 0 rgba(0,0,0,.5);border-color:var(--line2)}
+  .ph:nth-child(4n+1){grid-column:span 7;transform:rotate(-.7deg)}
+  .ph:nth-child(4n+2){grid-column:span 4;margin-top:clamp(12px,2.4vw,34px);transform:rotate(.9deg)}
+  .ph:nth-child(4n+3){grid-column:span 5;margin-left:5%;transform:rotate(.5deg)}
+  .ph:nth-child(4n+4){grid-column:span 6;margin-top:clamp(8px,1.8vw,24px);transform:rotate(-1deg)}
+  .collage.solo{display:block}
+  .collage.solo .ph{display:inline-block;max-width:100%;transform:rotate(-.5deg)}
+  .collage.solo.narrow .ph{transform:rotate(.7deg)}
+  .collage.solo .ph img{width:auto;max-width:100%;height:auto;max-height:min(720px,80vh)}
+
+  /* ---------- 引用 ---------- */
+  blockquote{
+    margin:22px 0;padding:16px 20px 16px 22px;max-width:46em;
+    background:var(--paper2);border-left:3px solid var(--accent2);
+    border-radius:4px 15px 5px 13px;transform:rotate(-.35deg);
+  }
+  blockquote p{margin:0;max-width:none}
+
+  /* ---------- 页脚 ---------- */
+  footer{
+    position:relative;z-index:1;max-width:1100px;margin:0 auto;
+    padding:22px clamp(14px,4vw,34px) 46px;border-top:1px solid var(--line);
+    color:var(--muted);font-size:.82rem;display:flex;justify-content:space-between;
+    gap:14px;flex-wrap:wrap;align-items:center
+  }
+  footer a{color:var(--muted)}
+  footer a:hover{color:var(--accent)}
+
+  /* ---------- 回到顶部 ---------- */
+  .to-top{
+    position:fixed;right:clamp(12px,3vw,24px);bottom:clamp(12px,3vw,24px);z-index:45;
+    width:44px;height:44px;display:grid;place-items:center;cursor:pointer;padding:0;
+    background:var(--paper);border:1px solid var(--line2);border-radius:6px 14px 5px 12px;
+    color:var(--ink);box-shadow:4px 5px 0 rgba(0,0,0,.45);
+    opacity:0;translate:0 10px;pointer-events:none;transition:.25s
+  }
+  .to-top.show{opacity:1;translate:0 0;pointer-events:auto}
+  .to-top:hover{border-color:var(--accent);color:var(--accent)}
+  .to-top svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+
+  /* ---------- 灯箱 ---------- */
+  .lightbox{
+    position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:clamp(10px,3vw,36px);
+    background:rgba(16,15,14,.95);opacity:0;visibility:hidden;transition:opacity .24s,visibility .24s
+  }
+  .lightbox.open{opacity:1;visibility:visible}
+  .lightbox img{
+    max-width:94vw;max-height:88vh;width:auto;height:auto;object-fit:contain;
+    border:6px solid var(--paper);border-radius:4px 16px 5px 13px;box-shadow:10px 12px 0 rgba(0,0,0,.55)
+  }
+  .lb-close{
+    position:absolute;top:14px;right:14px;width:42px;height:42px;cursor:pointer;
+    background:var(--paper);border:1px solid var(--line2);border-radius:5px 13px 5px 11px;
+    color:var(--ink);display:grid;place-items:center;font-size:1.1rem;line-height:1;
+    box-shadow:4px 4px 0 rgba(0,0,0,.45)
+  }
+  .lb-close:hover{border-color:var(--accent2)}
+  .lb-nav{
+    position:absolute;top:50%;transform:translateY(-50%);width:42px;height:58px;cursor:pointer;
+    background:var(--paper);border:1px solid var(--line2);border-radius:5px 13px 5px 13px;
+    color:var(--ink);display:grid;place-items:center;font-size:1.3rem;line-height:1;
+    box-shadow:4px 4px 0 rgba(0,0,0,.45)
+  }
+  .lb-nav:hover{border-color:var(--accent)}
+  .lb-prev{left:10px}.lb-next{right:10px}
+
+  @media (max-width:760px){
+    body{font-size:16px;line-height:1.85}
+    .sheet{grid-template-columns:repeat(6,1fr)}
+    .block:nth-of-type(3n+1),
+    .block:nth-of-type(3n+2){grid-column:1 / span 6}
+    .block:nth-of-type(3n+3){grid-column:1 / span 6}
+    .collage{grid-template-columns:repeat(6,1fr)}
+    .ph:nth-child(4n+1){grid-column:span 6;transform:rotate(-.6deg)}
+    .ph:nth-child(4n+2){grid-column:span 5;margin-left:auto;margin-top:0;transform:rotate(.8deg)}
+    .ph:nth-child(4n+3){grid-column:span 6;margin-left:0;transform:rotate(.4deg)}
+    .ph:nth-child(4n+4){grid-column:span 5;margin-left:auto;margin-top:0;transform:rotate(-.8deg)}
+    .collage.solo .ph,.collage.solo.narrow .ph{grid-column:span 6}
+    .bar nav{gap:12px;font-size:.8rem}
+    .lb-nav{display:none}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important}
+    html{scroll-behavior:auto}
+  }
+  @media print{
+    body{background:#fff;color:#111}
+    body::before,.bar,.to-top,.lightbox{display:none!important}
+    .sheet{display:block;max-width:none}
+    .ph{box-shadow:none;transform:none!important;break-inside:avoid}
+    a{color:#111;border-bottom:0}
+  }
+</style>
+</head>
+<body>
+
+<header class="bar">
+  <a class="logo" href="https://longerxiong.github.io/xiyun/">
+    <svg viewBox="0 0 24 24"><path d="M12 4.2c.9 4 1.7 5.7 3.6 6.5-1.9.8-2.7 2.5-3.6 6.6-.8-4.1-1.6-5.8-3.5-6.6 1.9-.8 2.7-2.5 3.5-6.5z"/><path d="M18.4 14.6c.4 1.7.8 2.4 1.7 2.7-.9.4-1.3 1.1-1.7 2.8-.4-1.7-.8-2.4-1.6-2.8.8-.3 1.2-1 1.6-2.7z"/></svg>
+    xiyun
+  </a>
+  <nav>
+    <a href="#prelude">前情提要</a>
+    <a href="#story">杨典的故事</a>
+    <a href="#again">重返聊群</a>
+    <a href="#more">未完待续</a>
+  </nav>
+</header>
+
+<main class="sheet">
+
+  <section class="block">
+    <h2 class="ht">神秘假地址</h2>
+    <div class="collage">
+      <figure class="ph">
+        <img src="/xiyun/picture/%E7%99%BD%E7%8E%89%E8%8B%B1%E5%A4%A7%E5%A4%B4.jpg" alt="白玉英" loading="lazy" data-zoom />
+      </figure>
+      <figure class="ph">
+        <img src="/xiyun/picture/%E6%9D%A8%E6%9E%97%E5%A4%A7%E5%A4%B4.jpg" alt="杨林" loading="lazy" data-zoom />
+      </figure>
+    </div>
+  </section>
+
+  <section class="block">
+    <h2 class="ht">举报中</h2>
+    <p>大家好，我是杨典，我爱叫一群人打号。</p>
+    <div class="collage solo">
+      <figure class="ph">
+        <img src="/xiyun/picture/%E9%82%A3%E4%B8%AA%E4%BA%BA.jpg" alt="那个人" loading="lazy" data-zoom />
+      </figure>
+    </div>
+  </section>
+
+  <section class="block">
+    <h2 class="ht">倪怕了</h2>
+    <div class="collage solo narrow">
+      <figure class="ph">
+        <img src="/xiyun/picture/pale.png" alt="怕了" loading="lazy" data-zoom />
+      </figure>
+    </div>
+  </section>
+
+  <section class="block">
+    <h2 class="ht">lowiq言论合计</h2>
+    <div class="collage">
+      <figure class="ph"><img src="/xiyun/picture/yanlun1.jpg" alt="言论1" loading="lazy" data-zoom /></figure>
+      <figure class="ph"><img src="/xiyun/picture/yanlun2.jpg" alt="言论2" loading="lazy" data-zoom /></figure>
+      <figure class="ph"><img src="/xiyun/picture/yanlun3.jpg" alt="言论3" loading="lazy" data-zoom /></figure>
+      <figure class="ph"><img src="/xiyun/picture/yanlun4.jpg" alt="言论4" loading="lazy" data-zoom /></figure>
+      <figure class="ph"><img src="/xiyun/picture/yanyun5.jpg" alt="言论5" loading="lazy" data-zoom /></figure>
+      <figure class="ph"><img src="/xiyun/picture/yanlun6.png" alt="言论6" loading="lazy" data-zoom /></figure>
+      <figure class="ph"><img src="/xiyun/picture/%E8%B6%85%E9%AB%98%E8%84%91%E5%AE%B9%E9%87%8F.jpg" alt="超高超脑容量" loading="lazy" data-zoom /></figure>
+      <figure class="ph"><img src="/xiyun/picture/%E4%BD%95%E8%AF%AD%E5%BA%8F.jpg" alt="何语序" loading="lazy" data-zoom /></figure>
+    </div>
+  </section>
+
+  <section class="block">
+    <h2 class="ht">精美图片</h2>
+    <div class="collage">
+      <figure class="ph"><img src="/xiyun/picture/datou.jpg" alt="大头" loading="lazy" data-zoom /></figure>
+      <figure class="ph"><img src="/xiyun/picture/him.jpg" alt="杨典him版" loading="lazy" data-zoom /></figure>
+      <figure class="ph"><img src="/xiyun/picture/tanzhutou.gif" alt="弹猪头" loading="lazy" data-zoom /></figure>
+      <figure class="ph"><img src="/xiyun/picture/chuizhutou.gif" alt="锤猪头" loading="lazy" data-zoom /></figure>
+    </div>
+  </section>
+
+  <section class="block" id="prelude">
+    <h2 class="ht">前情提要</h2>
+
+    <p>你是<strong>杨典</strong>的生物妈<strong>白玉英</strong>(联系热线<span class="tel">13577716576</span>)，今天你开的<strong>靓洁疗肤美容院</strong>资金欠缺了。没办法，你只能去银行贷款。在你向银行贷款39771.42元后，你很快就尝到了有钱的趣味。你并没有把这些钱用于美容院的开支，而是全部用来肆意挥霍。很快，你就成了失信人员，被银行告上了法院。当时的你就像被告上法院的Notch一样害怕。最终，法院把你列入失信执行人，并要求你</p>
+
+    <blockquote>
+      <p>于判决生效之日起十五日内偿还原告中国银行股份有限公司元江支行卡号为5248655309005371的信用卡本金39771.42元及计算至2018年8月21日的利息（含分期付款手续费、复利）1788.57元，共计41559.99元</p>
+    </blockquote>
+
+    <p>这件失信的事件不仅影响了你的信誉，还间接带坏了你的孩子杨典。</p>
+
+    <p>内容基于<a href="https://zxgk.court.gov.cn/shixin/" target="_blank" rel="noopener">中国执行信息公开网</a>
+    案号(2019)云0428执562号</p>
+
+    <blockquote>
+      <p>如何查询？ 只需要输入白玉英和她的身份证（见前文假地址）即可。</p>
+    </blockquote>
+  </section>
+
+  <section class="block" id="story">
+    <h2 class="ht">杨典的故事</h2>
+
+    <p>你叫<strong>杨典</strong>，今天你正在拿你妈妈的vivoX20手机刷着抖音精选（因为你的手机无法承受起完整版抖音）。突然你居然刷到一个名字为“<strong>迷你世界猪神反mc</strong>” 的视频。你顿时火冒三丈，立刻用你的小猪手截屏并发布了视频来网暴他。令你没想到的是，这个低质量的视频居然小火了！你看到视频评论下全是嘲讽你的，还有人问你几岁了，你只能瞎编一个高中毕业。</p>
+
+    <div class="collage solo">
+      <figure class="ph"><img src="/xiyun/picture/gaozhong.jpg" alt="高中毕业" loading="lazy" data-zoom /></figure>
+    </div>
+
+    <p><em>实际你的年龄是12岁</em></p>
+
+    <p>令你欣慰的是，还是有几个人支持你，你马上联合这几个人，想来猪神的抖音群聊大骂一场（因为你没有qq）。</p>
+
+    <p>可惜的是，猪神和他的哥几个攻击力实在太高，以至于你无法还手，只好打开你花10元购买的连点器疯狂刷你的表情包。</p>
+
+    <p>可惜的是，你并没有把自己的账号设为私密账号，甚至还在简介里挂了你家人的账号。很快，有你大头的视频就被疯狂传播</p>
+
+    <p>害怕的你赶紧把视频设为私密，并迅速退群，可惜为时已晚，你的大头被做成表情包在各个迷你群聊疯狂传播。</p>
+  </section>
+
+  <section class="block" id="again">
+    <h2 class="ht">重返聊群</h2>
+
+    <p>几天后，你越想越气。很快，你智商为0的大脑想出了办法——死不认账。只要你不承认这是你的大头，他们发的表情包就不是你。
+    于是你开了个小号来，可惜你的noiq大脑很快就自爆了。</p>
+
+    <div class="collage solo">
+      <figure class="ph"><img src="/xiyun/picture/zibao.jpg" alt="自爆" loading="lazy" data-zoom /></figure>
+    </div>
+
+    <p>你继续在群里发布lowiq言论</p>
+
+    <p><strong>见前文言论合集</strong></p>
+
+    <p>在群里看到一个女性动漫头像的人后，你立马性压抑了起来</p>
+
+    <p><em>尽管他是男的</em>。</p>
+
+    <p>你赶紧跟他一起聊了起来。</p>
+
+    <div class="collage">
+      <figure class="ph"><img src="/xiyun/picture/yayi1.jpg" alt="压抑1" loading="lazy" data-zoom /></figure>
+      <figure class="ph"><img src="/xiyun/picture/yayi2.jpg" alt="压抑2" loading="lazy" data-zoom /></figure>
+      <figure class="ph"><img src="/xiyun/picture/yayi3.jpg" alt="压抑3" loading="lazy" data-zoom /></figure>
+      <figure class="ph"><img src="/xiyun/picture/yayi4.jpg" alt="压抑4" loading="lazy" data-zoom /></figure>
+      <figure class="ph"><img src="/xiyun/picture/yayi6.jpg" alt="压抑6" loading="lazy" data-zoom /></figure>
+      <figure class="ph"><img src="/xiyun/picture/yayi7.jpg" alt="压抑7" loading="lazy" data-zoom /></figure>
+    </div>
+
+    <p>在后续的聊天中，你还把自己现在的大头发出来了。</p>
+
+    <p>在事件暴露后，你痛骂对方为马路大。并且发表辱华言论。</p>
+
+    <div class="collage">
+      <figure class="ph"><img src="/xiyun/picture/ruhua.jpg" alt="辱华" loading="lazy" data-zoom /></figure>
+      <figure class="ph"><img src="/xiyun/picture/huixuanbiao.jpg" alt="回旋镖" loading="lazy" data-zoom /></figure>
+    </div>
+
+    <p><em>还有回旋镖环节。</em></p>
+
+    <p>辱华的你很快遭受了抖反。</p>
+
+    <p>为你绑定抖音手机号帮你挡刀的叔叔唐雄（联系热线：<span class="tel">18887716630</span>）的身份证被出了。</p>
+
+    <p>在唐雄的身份证被出后，你仍旧没有收敛，因为在你的认知中，只要不承认就不是你。</p>
+
+    <p>为了防止骂人私信被封，你又用自己那如同棍母的大脑思考，最终决定把自己的手机号发出来，想要加微信和笔者骂。</p>
+
+    <div class="collage solo">
+      <figure class="ph"><img src="/xiyun/picture/shoujihao.jpg" alt="抖M" loading="lazy" data-zoom /></figure>
+    </div>
+
+    <p>联系热线<strong><span class="tel">17869920768</span></strong></p>
+
+    <p>可惜笔者给你打视频不敢接或者接了只敢用你的小猪手挡住。
+    <a href="/xiyun/video/bujie.mp4" target="_blank" rel="noopener">点击查看不敢接电话的杨典</a></p>
+
+    <p>最后只能发送一串你在抖音刷到的神秘代码后落荒而逃。</p>
+
+    <div class="collage">
+      <figure class="ph"><img src="/xiyun/picture/shenmidaima.jpg" alt="神秘代码" loading="lazy" data-zoom /></figure>
+      <figure class="ph"><img src="/xiyun/picture/taopao.jpg" alt="拉黑" loading="lazy" data-zoom /></figure>
+    </div>
+
+    <p>你在遭受大头被做成表情包和短信轰炸后终于怕了。你想要<em>线下真实</em>猪神无果后给猪神讲道理(但似乎无人在意)。</p>
+
+    <div class="collage">
+      <figure class="ph"><img src="/xiyun/picture/zhengshi.jpg" alt="线下真实" loading="lazy" data-zoom /></figure>
+      <figure class="ph"><img src="/xiyun/picture/daoli.jpg" alt="讲道理(似乎无人在意)" loading="lazy" data-zoom /></figure>
+    </div>
+  </section>
+
+  <section class="block" id="more">
+    <h2 class="ht">未完待续</h2>
+
+    <p>如果你有杨典的最新消息请联系沃。你可以前往本网站的<a href="https://github.com/longerxiong/xiyun" target="_blank" rel="noopener">GitHub页面</a>提交Issue,你也可以加入qq群聊(1080617359)、抖音群聊(951072322626)或tg群聊(<a href="https://t.me/PigGodFans" target="_blank" rel="noopener">@PigGodFans</a>),就算你没有意见，依然推荐你加入群聊聊天。
+    友情群聊:迷你天团外星总部(<a href="https://t.me/mntt666" target="_blank" rel="noopener">Telegram 群 @mntt666</a>)</p>
+  </section>
+
+</main>
+
+<footer>
+  <span>抖音乐子栖云(杨典)</span>
+  <span><a href="https://github.com/longerxiong/xiyun" target="_blank" rel="noopener">GitHub</a></span>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">
+  <svg viewBox="0 0 24 24"><path d="M12 19.2c-.2-4.4-.4-8.6-.5-12.6M7 11l4.6-4.6 4.4 4.8"/></svg>
+</button>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true">
+  <button class="lb-close" id="lbClose" type="button" aria-label="关闭">✕</button>
+  <button class="lb-nav lb-prev" id="lbPrev" type="button" aria-label="上一张">‹</button>
+  <button class="lb-nav lb-next" id="lbNext" type="button" aria-label="下一张">›</button>
+  <img id="lbImg" src="" alt="" />
+</div>
+
+<script>
+(function () {
+  "use strict";
+
+  var toTop = document.getElementById("toTop");
+
+  function onScroll() {
+    if (toTop) { toTop.classList.toggle("show", window.scrollY > 480); }
+  }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+
+  if (toTop) {
+    toTop.addEventListener("click", function () {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  }
+
+  var lightbox = document.getElementById("lightbox");
+  var lbImg = document.getElementById("lbImg");
+  var lbClose = document.getElementById("lbClose");
+  var lbPrev = document.getElementById("lbPrev");
+  var lbNext = document.getElementById("lbNext");
+  var zoomables = Array.prototype.slice.call(document.querySelectorAll("img[data-zoom]"));
+  var current = 0;
+
+  function openLb(index) {
+    if (!lightbox || !zoomables.length) { return; }
+    current = (index + zoomables.length) % zoomables.length;
+    var img = zoomables[current];
+    lbImg.src = img.getAttribute("src");
+    lbImg.alt = img.alt || "";
+    lightbox.classList.add("open");
+    lightbox.setAttribute("aria-hidden", "false");
+    document.body.style.overflow = "hidden";
+  }
+
+  function closeLb() {
+    if (!lightbox) { return; }
+    lightbox.classList.remove("open");
+    lightbox.setAttribute("aria-hidden", "true");
+    document.body.style.overflow = "";
+    lbImg.src = "";
+  }
+
+  zoomables.forEach(function (img, i) {
+    img.addEventListener("click", function () { openLb(i); });
+  });
+
+  if (lbClose) { lbClose.addEventListener("click", closeLb); }
+  if (lbPrev) { lbPrev.addEventListener("click", function () { openLb(current - 1); }); }
+  if (lbNext) { lbNext.addEventListener("click", function () { openLb(current + 1); }); }
+  if (lightbox) {
+    lightbox.addEventListener("click", function (e) {
+      if (e.target === lightbox) { closeLb(); }
+    });
+  }
+  document.addEventListener("keydown", function (e) {
+    if (!lightbox || !lightbox.classList.contains("open")) { return; }
+    if (e.key === "Escape") { closeLb(); }
+    if (e.key === "ArrowLeft") { openLb(current - 1); }
+    if (e.key === "ArrowRight") { openLb(current + 1); }
+  });
+})();
+</script>
+</body>
+</html>
